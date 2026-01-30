@@ -1,0 +1,39 @@
+.apply-container {
+  background: #f7f9fc;
+  padding: 40px 0;
+}
+
+.apply-box {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #eef1f5;
+  max-width: 700px;
+  margin: auto;
+}
+
+.apply-box label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.apply-box input,
+.apply-box select,
+.apply-box textarea {
+  border-radius: 8px;
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+.apply-box input:focus,
+.apply-box select:focus,
+.apply-box textarea:focus {
+  border-color: #00a76f;
+  box-shadow: none;
+}
+
+.apply-box button {
+  border-radius: 8px;
+  font-weight: 600;
+}

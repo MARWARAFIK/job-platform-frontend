@@ -1,0 +1,49 @@
+.candidat-profile-container {
+  background: #f7f9fc;
+  padding: 20px;
+}
+
+/* Header */
+.profile-header {
+  border-radius: 12px;
+  border: 1px solid #eef1f5;
+  background: white;
+}
+
+.profile-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid white;
+  object-fit: cover;
+}
+
+/* Cards */
+.card {
+  border-radius: 12px;
+  border: 1px solid #eef1f5;
+  background: white;
+}
+
+/* Sidebar */
+.profile-sidebar p {
+  font-size: 14px;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.profile-sidebar h5 {
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+/* Progress bar */
+.progress {
+  height: 8px;
+  border-radius: 10px;
+}
+.progress-bar {
+  border-radius: 10px;
+}

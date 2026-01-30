@@ -1,0 +1,35 @@
+.publish-container {
+  background: #f7f9fc;
+  padding: 20px;
+}
+
+.publish-box {
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #eef1f5;
+}
+
+.publish-box label {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.publish-box input,
+.publish-box textarea,
+.publish-box select {
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.publish-box h5 {
+  font-weight: 700;
+  margin-top: 20px;
+}
+
+.publier-container {
+  max-width: 700px;
+}
+
+.card {
+  border-radius: 12px;
+}

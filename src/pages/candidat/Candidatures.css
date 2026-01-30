@@ -1,0 +1,89 @@
+.candidature-container {
+  background: #f7f9fc;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+.candidature-box {
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #eef1f5;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+}
+
+/* Notification */
+.notif-box {
+  background: #e6f9f0;
+  color: #0f9d58;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* Filter Buttons */
+.filter-buttons button {
+  border: none;
+  padding: 8px 16px;
+  margin-right: 8px;
+  border-radius: 20px;
+  background: #f1f4f9;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filter-buttons button.active {
+  background: #0d6efd;
+  color: white;
+}
+
+/* Cards */
+.application-card {
+  background: white;
+  border: 1px solid #eef1f5;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  transition: 0.2s;
+}
+
+.application-card:hover {
+  transform: translateY(-4px);
+}
+
+.application-card h5 {
+  font-weight: 700;
+}
+
+.company {
+  color: #666;
+  font-size: 14px;
+}
+
+.date {
+  font-size: 13px;
+  color: #999;
+}
+
+/* Status Badge */
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.status.accepted {
+  background: #e6f9f0;
+  color: #0f9d58;
+}
+
+.status.refused {
+  background: #fdeaea;
+  color: #d93025;
+}
+
+.status.pending {
+  background: #fff7e6;
+  color: #f9ab00;
+}

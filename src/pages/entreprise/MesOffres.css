@@ -1,0 +1,176 @@
+/* PAGE BACKGROUND */
+.page-content {
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+.offres-page {
+  padding: 20px;
+}
+
+/* MAIN CARD */
+.job-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 20px 22px;
+  border: 1px solid #e5e7eb;
+  transition: 0.25s ease;
+}
+
+.job-card:hover {
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+  transform: translateY(-4px);
+}
+
+/* HEADER */
+.job-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.job-logo {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  border: 1px solid #e5e7eb;
+  padding: 5px;
+  background: white;
+}
+
+.company-name {
+  font-weight: 600;
+  font-size: 14px;
+  color: #374151;
+}
+
+.job-time {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+/* TITLE */
+.job-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #111827;
+  margin-top: 10px;
+}
+
+/* DESCRIPTION */
+.job-description {
+  font-size: 14px;
+  color: #6b7280;
+  margin-top: 6px;
+}
+
+/* DETAILS */
+.job-detail {
+  font-size: 14px;
+  color: #4b5563;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* SALARY */
+.job-salary {
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* SKILLS TAGS */
+.job-description,
+.job-detail,
+.job-salary {
+  line-height: 1.5;
+}
+
+/* FOOTER */
+.job-footer {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 12px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* LOCATION */
+.job-location {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* STARS */
+.job-rating {
+  font-weight: 600;
+  color: #111827;
+}
+
+.verified {
+  color: #2563eb;
+  font-weight: 600;
+  margin-left: 4px;
+}
+
+/* BUTTONS */
+.btn-modifier {
+  background: #16a34a;
+  color: white;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-weight: 600;
+  border: none;
+}
+
+.btn-modifier:hover {
+  background: #15803d;
+}
+
+.btn-supprimer {
+  background: #dc2626;
+  color: white;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-weight: 600;
+  border: none;
+}
+
+.btn-supprimer:hover {
+  background: #b91c1c;
+}
+
+/* EDIT MODE FORM */
+form label {
+  font-weight: 600;
+  font-size: 14px;
+  color: #374151;
+}
+
+form input,
+form textarea,
+form select {
+  border-radius: 8px !important;
+  border: 1px solid #d1d5db !important;
+  font-size: 14px;
+}
+
+/* SAVE / CANCEL */
+.btn-success {
+  background: #16a34a !important;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 18px;
+}
+
+.btn-secondary {
+  border-radius: 8px;
+  padding: 8px 18px;
+}
+
+/* LOGO PREVIEW */
+.logo-preview {
+  border: 2px solid #16a34a;
+  padding: 3px;
+}

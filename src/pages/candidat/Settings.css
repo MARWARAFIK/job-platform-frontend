@@ -1,0 +1,23 @@
+
+/* SAME publish style */
+.publish-container {
+  background: #f7f9fc;
+  padding: 20px;
+}
+
+.publish-box {
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #eef1f5;
+}
+
+.publish-box label {
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.publish-box input,
+.publish-box textarea {
+  border-radius: 8px;
+  padding: 10px;
+}

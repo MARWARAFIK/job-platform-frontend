@@ -1,0 +1,86 @@
+.offres-page {
+  background: #f7f9fc;
+  padding-bottom: 50px;
+}
+
+/* CARD */
+.job-card {
+  background: white;
+  border-radius: 12px;
+  transition: 0.3s;
+  border: 1px solid #f0f0f0;
+}
+
+.job-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* HEADER */
+.job-header {
+  display: flex;
+  align-items: center;
+}
+
+.job-logo {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #eee;
+}
+
+/* COMPANY */
+.company-name {
+  font-weight: 600;
+  margin: 0;
+}
+
+.job-time {
+  font-size: 12px;
+  color: gray;
+}
+
+/* TITLE */
+.job-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+/* SALARY */
+.job-salary {
+  font-size: 16px;
+  font-weight: 600;
+  color: #6c757d;
+  margin-top: 8px;
+}
+
+/* FOOTER */
+.job-footer {
+  font-size: 14px;
+  color: gray;
+}
+
+/* LOCATION */
+.job-location {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* RATING */
+.job-rating {
+  font-weight: 600;
+  color: #444;
+}
+
+/* VERIFIED BADGE */
+.verified {
+  background: #e6f7f1;
+  color: #0f9d58;
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  margin-left: 5px;
+}

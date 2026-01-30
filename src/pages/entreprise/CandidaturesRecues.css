@@ -1,0 +1,158 @@
+.page-content {
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+/* CARD */
+.candidate-card {
+  background: white;
+  border-radius: 14px;
+  padding: 18px;
+  border: 1px solid #e5e7eb;
+  transition: 0.25s ease;
+}
+
+.candidate-card:hover {
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+  transform: translateY(-3px);
+}
+
+/* HEADER */
+.candidate-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.candidate-header h5 {
+  font-weight: 700;
+  color: #111827;
+}
+
+.job-badge {
+  background: #16a34a;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* BODY */
+.candidate-body p {
+  font-size: 14px;
+  color: #374151;
+  margin-bottom: 6px;
+}
+
+.candidate-message {
+  background: #f0fdf4;
+  border-left: 4px solid #16a34a;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+/* FOOTER */
+.candidate-footer {
+  margin-top: 12px;
+}
+
+.footer-buttons {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+/* BUTTONS */
+.btn-resume {
+  background: #16a34a;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  border: none;
+}
+
+.btn-resume:hover {
+  background: #15803d;
+}
+
+.btn-delete {
+  background: #dc2626;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  border: none;
+}
+
+.btn-delete:hover {
+  background: #b91c1c;
+}
+
+.btn-profile {
+  background: #16a34a;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  border: none;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn-profile:hover {
+  background: #15803d;
+  color: white;
+  text-decoration: none;
+}
+
+/* DATE */
+.date-text {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+/* STATUS BADGE */
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-en-attente {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.status-accept {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.status-refuse {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+/* STATUS SELECT */
+.status-select {
+  width: auto;
+  min-width: 120px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  border: 1px solid #d1d5db;
+  background: white;
+}
+
+.status-select:focus {
+  outline: none;
+  border-color: #16a34a;
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.1);
+}

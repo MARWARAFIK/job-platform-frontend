@@ -1,0 +1,171 @@
+/* =========================
+   RESET
+========================= */
+* {
+  box-sizing: border-box;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 70px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 40px;
+  background: transparent; /* ✅ background removed */
+  color: white;
+
+  z-index: 1000;
+}
+
+/* =========================
+   LOGO
+========================= */
+.navbar-logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.navbar-logo span {
+  color: #10b981;
+}
+
+/* =========================
+   MENU
+========================= */
+.navbar-menu {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  height: 100%;
+}
+
+.navbar-menu li {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-menu a {
+  font-size: 16px;
+  color: white;
+  transition: color 0.2s ease;
+}
+
+.navbar-menu a:hover {
+  color: #10b981;
+}
+
+/* =========================
+   RIGHT SIDE (ICONS)
+========================= */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  height: 100%;
+}
+
+/* ICON WRAPPER (ALIGNMENT) */
+.icon-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ICON STYLE (SAFE FOR react-icons) */
+.icon {
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.icon:hover {
+  color: #10b981;
+}
+
+/* NOTIFICATION ICON */
+.notification-icon {
+  color: white;
+}
+
+.notification-icon:hover {
+  color: #10b981;
+}
+
+/* =========================
+   USER DROPDOWN
+========================= */
+.user-container {
+  position: relative;
+}
+
+.dropdown {
+  position: absolute;
+  top: 45px;
+  right: 0;
+
+  background: white;
+  border-radius: 6px;
+  min-width: 160px;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+
+  display: flex;
+  flex-direction: column;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  z-index: 2000;
+}
+
+.dropdown a {
+  padding: 12px 15px;
+  font-size: 14px;
+  color: #333;
+}
+
+.dropdown a:hover {
+  background: #f1f5f9;
+}
+
+.dropdown .logout {
+  color: #dc2626;
+  font-weight: 500;
+}
+
+/* SHOW DROPDOWN */
+.dropdown.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* =========================
+   PAGE CONTENT OFFSET
+========================= */
+.page-content {
+  padding-top: 80px;
+}

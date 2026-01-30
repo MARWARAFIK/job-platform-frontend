@@ -1,0 +1,86 @@
+/* CSS Variables for modern theming */
+:root {
+  --primary-color: #0f766e;
+  --secondary-color: #102f15;
+  --text-color: #ffffff;
+  --shadow-color: rgba(0, 0, 0, 0.2);
+}
+
+.jobstack-hero {
+  position: relative;
+  height: 350px;
+  background-image: linear-gradient(rgba(1, 25, 1, 0.55), rgba(3, 27, 3, 0.55)),
+    url("https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  overflow: hidden;
+  box-shadow: 0 10px 30px var(--shadow-color);
+  border-radius: 0 0 20px 20px;
+}
+
+/* Modern gradient animation */
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Subtle overlay for depth */
+.jobstack-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 30% 40%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+              radial-gradient(circle at 70% 60%, rgba(255, 255, 255, 0.05) 0%, transparent 50%);
+}
+
+/* Content with modern typography */
+.jobstack-content {
+  position: relative;
+  z-index: 2;
+  color: var(--text-color);
+  padding: 20px;
+  animation: fadeInUp 1s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.jobstack-content h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  text-shadow: 2px 2px 4px var(--shadow-color);
+  letter-spacing: -1px;
+  line-height: 1.2;
+}
+
+.jobstack-content p {
+  font-size: 16px;
+  opacity: 0.9;
+  font-weight: 300;
+  text-shadow: 1px 1px 2px var(--shadow-color);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Modern wave effect */
+.jobstack-wave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120' preserveAspectRatio='none'%3E%3Cpath d='M0,60 C300,100 600,20 900,60 C1050,80 1200,40 1200,60 L1200,120 L0,120 Z' fill='%23ffffff' opacity='0.1'/%3E%3C/svg%3E") no-repeat center bottom;
+  background-size: cover;
+}
